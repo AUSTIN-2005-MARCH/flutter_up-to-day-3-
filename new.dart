@@ -1,293 +1,218 @@
 import 'package:flutter/material.dart';
 
-class MyContainer extends StatefulWidget {
-  const MyContainer({super.key});
+class project extends StatefulWidget {
+  const project({super.key});
 
   @override
-  State<MyContainer> createState() => _MyContainerState();
+  State<project> createState() => _projectState();
 }
 
-class _MyContainerState extends State<MyContainer> {
+class _projectState extends State<project> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Padding(
-        padding: const EdgeInsets.all(8.0),
-        child: Column(
-          children: [
-            SizedBox(height: 80),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      body: Column(
+        children: [
+          SizedBox(height: 55),
+          Card(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.circular(25),
+            ),
+            color: Colors.amber[600],
+            child: Row(
               children: [
+                Padding(
+                  padding: const EdgeInsets.all(10),
+                  child: Icon(Icons.photo, size: 100, color: Colors.grey),
+                ),
                 Column(
                   children: [
-                    Container(
-                      width: 180,
-                      height: 150,
-
-                      decoration: BoxDecoration(
-                        color: const Color.fromARGB(255, 207, 201, 201),
-                        borderRadius: BorderRadius.only(
-                          topLeft: Radius.circular(20),
-                          topRight: Radius.circular(20),
-                        ),
-                      ),
-                      child: Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                        children: [
-                          Icon(Icons.person, size: 40, color: Colors.blue),
-                          Text(
-                            '2234',
-                            style: TextStyle(fontSize: 20, color: Colors.blue),
-                          ),
-                        ],
-                      ),
+                    Text(
+                      'Photo Albam',
+                      style: TextStyle(color: Colors.white, fontSize: 20),
                     ),
-                    Column(
-                      children: [
-                        Container(
-                          width: 180,
-                          height: 90,
-                          decoration: BoxDecoration(
-                            color: Colors.blue,
-                            borderRadius: BorderRadius.only(
-                              bottomLeft: Radius.circular(20),
-                              bottomRight: Radius.circular(20),
-                            ),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                'Student',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 20,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
+                    Padding(
+                      padding: const EdgeInsets.only(right: 60),
+                      child: Text(
+                        'TWICE',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
+                      ),
                     ),
                   ],
                 ),
-                Row(
-                  children: [
-                    Column(
-                      children: [
-                        Container(
-                          width: 180,
-                          height: 150,
-                          decoration: BoxDecoration(
-                            color: const Color.fromARGB(255, 207, 201, 201),
-                            borderRadius: BorderRadius.only(
-                              topRight: Radius.circular(20),
-                              topLeft: Radius.circular(20),
-                            ),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                            children: [
-                              Icon(
-                                Icons.date_range_outlined,
-                                size: 40,
-                                color: Colors.blue,
-                              ),
-                              Text(
-                                '10',
-                                style: TextStyle(
-                                  fontSize: 20,
-                                  color: Colors.blue,
-                                ),
-                              ),
-                            ],
-                          ),
+                //SizedBox(width: 30),
+                Padding(
+                  padding: const EdgeInsets.only(top: 60),
+                  child: Row(
+                    children: [
+                      Text(
+                        'Edit',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
                         ),
-                        Container(
-                          width: 180,
-                          height: 90,
-                          decoration: BoxDecoration(
-                            color: Colors.blue,
-                            borderRadius: BorderRadius.only(
-                              bottomLeft: Radius.circular(20),
-                              bottomRight: Radius.circular(20),
-                            ),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                'News',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 20,
-                                ),
-                              ),
-                            ],
-                          ),
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Create',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
                         ),
-                      ],
-                    ),
-                  ],
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Delete',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ],
             ),
-            SizedBox(height: 20),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          ),
+          SizedBox(height: 55),
+          Card(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.circular(25),
+            ),
+            color: Colors.green[600],
+            child: Row(
               children: [
-                Column(
-                  children: [
-                    Container(
-                      width: 180,
-                      height: 120,
-                      decoration: BoxDecoration(
-                        color: const Color.fromARGB(255, 207, 201, 201),
-                        borderRadius: BorderRadius.only(
-                          topLeft: Radius.circular(20),
-                          topRight: Radius.circular(20),
-                        ),
-                      ),
-                      child: Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                        children: [
-                          Icon(Icons.person, size: 40, color: Colors.blue),
-                          Text(
-                            '2234',
-                            style: TextStyle(fontSize: 20, color: Colors.blue),
-                          ),
-                        ],
-                      ),
-                    ),
-                    Column(
-                      children: [
-                        Container(
-                          width: 180,
-                          height: 90,
-                          decoration: BoxDecoration(
-                            color: Colors.blue,
-                            borderRadius: BorderRadius.only(
-                              bottomLeft: Radius.circular(20),
-                              bottomRight: Radius.circular(20),
-                            ),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                'Student',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 20,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        Card(
-                          elevation: 10,
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadiusGeometry.circular(5),
-                          ),
-                          color: Colors.amber,
-                          child: Padding(
-                            padding: const EdgeInsets.all(10),
-                            child: Padding(
-                              padding: const EdgeInsets.only(right: 30),
-                              child: Padding(
-                                padding: const EdgeInsets.only(left: 30),
-                                child: Text('Aplly'),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ],
+                Padding(
+                  padding: const EdgeInsets.all(10),
+                  child: Icon(Icons.alarm, size: 100, color: Colors.grey),
                 ),
 
                 Column(
                   children: [
-                    Container(
-                      width: 180,
-                      height: 120,
-                      decoration: BoxDecoration(
-                        color: const Color.fromARGB(255, 222, 218, 218),
-                        borderRadius: BorderRadius.only(
-                          topLeft: Radius.circular(20),
-                          topRight: Radius.circular(20),
-                        ),
-                      ),
-                      child: Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                        children: [
-                          Icon(
-                            Icons.date_range_outlined,
-                            size: 40,
-                            color: Colors.blue,
-                          ),
-                          Text(
-                            '10',
-                            style: TextStyle(fontSize: 20, color: Colors.blue),
-                          ),
-                        ],
+                    Padding(
+                      padding: const EdgeInsets.only(right: 75),
+                      child: Text(
+                        'Time',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
                       ),
                     ),
-                    Column(
-                      children: [
-                        Container(
-                          width: 180,
-                          height: 90,
-                          decoration: BoxDecoration(
-                            color: Colors.blue,
-                            borderRadius: BorderRadius.only(
-                              bottomLeft: Radius.circular(20),
-                              bottomRight: Radius.circular(20),
-                            ),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Text(
-                                'News',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 20,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                    Card(
-                      elevation: 10,
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadiusGeometry.circular(5),
-                      ),
-                      color: Colors.amber,
-                      child: Padding(
-                        padding: const EdgeInsets.all(10),
-                        child: Padding(
-                          padding: const EdgeInsets.only(right: 30),
-                          child: Padding(
-                            padding: const EdgeInsets.only(left: 30),
-                            child: Text('flutter'),
-                          ),
-                        ),
+                    Padding(
+                      padding: const EdgeInsets.only(right: 60),
+                      child: Text(
+                        'TWICE',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
                       ),
                     ),
                   ],
                 ),
+                //SizedBox(width: 0),
+                Padding(
+                  padding: const EdgeInsets.only(top: 60),
+                  child: Row(
+                    children: [
+                      Text(
+                        'Edit',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Create',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Delete',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
               ],
             ),
-          ],
-        ),
+          ),
+          SizedBox(height: 55),
+          Card(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.circular(25),
+            ),
+            color: Colors.pink[600],
+            child: Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.all(10),
+                  child: Icon(Icons.person_4, size: 100, color: Colors.grey),
+                ),
+                Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(right: 55),
+                      child: Text(
+                        'Access',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.only(right: 60),
+                      child: Text(
+                        'TWICE',
+                        style: TextStyle(color: Colors.white, fontSize: 20),
+                      ),
+                    ),
+                  ],
+                ),
+                //SizedBox(width: 30),
+                Padding(
+                  padding: const EdgeInsets.only(top: 60),
+                  child: Row(
+                    children: [
+                      Text(
+                        'Edit',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Create',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                      SizedBox(width: 20),
+                      Text(
+                        'Delete',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                          fontSize: 15,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }
